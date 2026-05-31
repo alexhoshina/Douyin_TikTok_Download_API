@@ -106,6 +106,7 @@ description = f"""
 - **文档**: [API Documentation](https://douyin.wtf/docs)
 #### 备注
 - 本项目仅供学习交流使用，不得用于违法用途，否则后果自负。
+- API 令牌认证可在 `config.yaml` 的 `API.Auth_Enable` 中启用或关闭；启用后请在请求头中传入 `Authorization: Bearer <token>`（或 `API.Auth_Header_Name` 配置的名称）。
 - 如果你不想自己部署，可以直接使用我们的在线API服务：[Douyin_TikTok_Download_API](https://douyin.wtf/docs)
 - 如果你需要更稳定以及更多功能的API服务，可以使用付费API服务：[TikHub API](https://api.tikhub.io/)
 
@@ -119,6 +120,7 @@ description = f"""
 - **Documentation**: [API Documentation](https://douyin.wtf/docs)
 #### Note
 - This project is for learning and communication only, and shall not be used for illegal purposes, otherwise the consequences shall be borne by yourself.
+- API token authentication can be enabled or disabled with `API.Auth_Enable` in `config.yaml`; when enabled, send `Authorization: Bearer <token>` (or the header configured by `API.Auth_Header_Name`) with API requests.
 - If you do not want to deploy it yourself, you can directly use our online API service: [Douyin_TikTok_Download_API](https://douyin.wtf/docs)
 - If you need a more stable and feature-rich API service, you can use the paid API service: [TikHub API](https://api.tikhub.io)
 """

@@ -1,4 +1,5 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends
+from app.api.auth import verify_api_key
 from app.api.endpoints import (
     tiktok_web,
     tiktok_app,
@@ -7,7 +8,7 @@ from app.api.endpoints import (
     hybrid_parsing, ios_shortcut, download,
 )
 
-router = APIRouter()
+router = APIRouter(dependencies=[Depends(verify_api_key)])
 
 # TikTok routers
 router.include_router(tiktok_web.router, prefix="/tiktok/web", tags=["TikTok-Web-API"])

@@ -34,6 +34,11 @@ API:
   Update_Time: 2025/03/16    # API update time | API更新时间
   Environment: Demo    # API environment | API环境
 
+  # API Authentication
+  Auth_Enable: true    # Enable API token authentication | 启用API令牌认证
+  Auth_Token: "replace-with-your-token"    # API token | API令牌
+  Auth_Header_Name: "Authorization"    # API authentication header name | API认证请求头名称
+
   # Download Configuration
   Download_Switch: true    # Enable download function | 启用下载功能
 
