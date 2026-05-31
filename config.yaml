@@ -37,7 +37,7 @@ API:
   # API Authentication
   Auth_Enable: true    # Enable API token authentication | 启用API令牌认证
   Auth_Token: "replace-with-your-token"    # API token | API令牌
-  Auth_Header_Name: "X-API-Key"    # API authentication header name | API认证请求头名称
+  Auth_Header_Name: "Authorization"    # API authentication header name | API认证请求头名称
 
   # Download Configuration
   Download_Switch: true    # Enable download function | 启用下载功能

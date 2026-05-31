@@ -20,12 +20,12 @@ def test_api_requires_token_header():
 
 
 def test_api_rejects_invalid_token():
-    response = client.get('/api/ios/shortcut', headers={'X-API-Key': 'wrong-token'})
+    response = client.get('/api/ios/shortcut', headers={'Authorization': 'Bearer wrong-token'})
 
     assert response.status_code == 403
 
 
 def test_api_allows_valid_token():
-    response = client.get('/api/ios/shortcut', headers={'X-API-Key': 'replace-with-your-token'})
+    response = client.get('/api/ios/shortcut', headers={'Authorization': 'Bearer replace-with-your-token'})
 
     assert response.status_code == 200

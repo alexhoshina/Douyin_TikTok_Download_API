@@ -324,10 +324,10 @@ https://www.tiktok.com/@evil0ctal/video/7156033831819037994
 
 ***API演示：***
 
-启用 API 令牌认证后，请在调用 `/api/*` 接口时携带配置的请求头（默认 `X-API-Key`）：
+启用 API 令牌认证后，请在调用 `/api/*` 接口时携带配置的请求头（默认 `Authorization`）：
 
 ```bash
-curl -H "X-API-Key: <token>" \
+curl -H "Authorization: Bearer <token>" \
   "https://api.douyin.wtf/api/hybrid/video_data?url=[视频链接/Video URL]&minimal=false"
 ```
 
@@ -344,10 +344,10 @@ curl -H "X-API-Key: <token>" \
 API:
   Auth_Enable: true
   Auth_Token: "replace-with-your-token"
-  Auth_Header_Name: "X-API-Key"
+  Auth_Header_Name: "Authorization"
 ```
 
-- `Auth_Enable: true`：启用认证，所有挂载到 `/api` 的接口都需要携带 `X-API-Key: <token>`。
+- `Auth_Enable: true`：启用认证，所有挂载到 `/api` 的接口都需要携带 `Authorization: Bearer <token>`。
 - `Auth_Enable: false`：关闭认证，接口保持原有公开访问方式。
 - `Auth_Header_Name` 可改为自定义请求头名称；修改后需要重启服务。
 
