@@ -303,8 +303,30 @@ Online:<https://api.douyin.wtf/docs>
 
 **_API demo:_**
 
+When API token authentication is enabled, include the configured request header (default `X-API-Key`) when calling `/api/*` endpoints:
+
+```bash
+curl -H "X-API-Key: <token>" \
+  "https://api.douyin.wtf/api/hybrid/video_data?url=[Video URL]&minimal=false"
+```
+
 -   Crawl video data (TikTok or Douyin hybrid analysis)`https://api.douyin.wtf/api/hybrid/video_data?url=[视频链接/Video URL]&minimal=false`
 -   Download videos/photo albums (TikTok or Douyin hybrid analysis)`https://api.douyin.wtf/api/download?url=[视频链接/Video URL]&prefix=true&with_watermark=false`
+
+**_API token authentication configuration:_**
+
+Configure the authentication switch, token, and header name in the `API` section of the project-root `config.yaml`:
+
+```yaml
+API:
+  Auth_Enable: true
+  Auth_Token: "replace-with-your-token"
+  Auth_Header_Name: "X-API-Key"
+```
+
+-   `Auth_Enable: true`: enable authentication. All endpoints mounted under `/api` must include `X-API-Key: <token>`.
+-   `Auth_Enable: false`: disable authentication and keep the previous public access behavior.
+-   `Auth_Header_Name` can be changed to a custom request header name; restart the service after changing it.
 
 **_For more demonstrations, please see the documentation..._**
 
